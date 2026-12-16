@@ -20,7 +20,7 @@ Spreek je Nederlands? Dan mag je gewoon in het Nederlands iets sturen.
 
 ## My best work: Scouting Het ZuiderKruis
 
-I've been a leader at [Scouting Het ZuiderKruis](https://zuiderkruis.nl) since 2023. It's a water scouting group in Hilversum with boats, sails and a clubhouse. I'm also the one who builds and hosts the group's software, for real users who depend on it every week.
+I've been a leader at [Scouting ZuiderKruis](https://zuiderkruis.nl) since 2023. It's a water scouting group in Hilversum with boats, sails and a clubhouse. I'm also the one who builds and hosts the group's software, for real users who depend on it every week.
 
 <div align="center">
   <a href="https://soos.zuiderkruis.nl"><img src="https://img.shields.io/badge/Visit-Soos-2C3E50?style=for-the-badge" alt="Visit the Soos" /></a>
