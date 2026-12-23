@@ -7,7 +7,7 @@
 
   <br>
 
-  <a href="https://zuiderkruis.nl"><img src="https://img.shields.io/badge/Scouting-Het%20ZuiderKruis-399CCD?style=for-the-badge" alt="Scouting ZuiderKruis" /></a>
+  <a href="https://zuiderkruis.nl"><img src="https://img.shields.io/badge/Scouting-%20ZuiderKruis-399CCD?style=for-the-badge" alt="Scouting ZuiderKruis" /></a>
   <a href="https://timvanderkloet.com"><img src="https://img.shields.io/badge/Portfolio-timvanderkloet.com-ff80ff?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/dynamic/json?label=Working%20On&query=$[0].repo.name&url=https://api.github.com/users/programmer-timmy/events&style=for-the-badge&color=blueviolet" alt="Latest repository I pushed to" />
 </div>
